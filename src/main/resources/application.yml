@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/backend_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  application:
+    name: backend-challenge
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: mysecretkey
+    expiration: 3600000
